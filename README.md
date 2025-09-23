@@ -1,9 +1,9 @@
-# Currency Exchange — Overview
+# Currency Exchange - Overview
 
 ### Project repositories
 
-* **Backend & Tiny Terminal Client:** `<https://github.com/your-user/your-backend-repo>`
-* **Android App:** `<https://github.com/your-user/your-android-repo>`
+* **Backend & Tiny Terminal Client:** <https://github.com/ahmadyardimli/nbp-currency-exchange-backend>
+* **Android App:** <https://github.com/ahmadyardimli/nbp-currency-exchange-android>
 
 A simple, end-to-end currency exchange system:
 
